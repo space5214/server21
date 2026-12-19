@@ -1,0 +1,3 @@
+# Dans l’ordre : pièces, puissance, déplacement
+diamonds: [5, 7, 4]
+duration-seconds: 300

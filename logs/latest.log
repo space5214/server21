@@ -1,0 +1,129 @@
+[11:12:16] [ServerMain/INFO]: [bootstrap] Running Java 25 (Java HotSpot(TM) 64-Bit Server VM 25.0.5.0.3+1-LTS-2; Oracle Corporation null) on Windows 11 10.0 (amd64)
+[11:12:16] [ServerMain/INFO]: [bootstrap] Loading Paper 26.3-273-main@f9a9898 (2026-12-01T09:41:35Z) for Minecraft 26.3
+[11:12:16] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[11:12:16] [ServerMain/INFO]: [PluginInitializerManager] Initialized 2 plugins
+[11:12:16] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (2):
+ - TycoonPack (0.6.0), TycoonSimulator (0.14.0)
+[11:12:20] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
+[11:12:20] [ServerMain/INFO]: [com.destroystokyo.paper.profile.PaperServicesDiscoveryService] Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[11:12:20] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 426.7ms
+[11:12:22] [Worker-Main-3/INFO]: Loaded 1866 advancements
+[11:12:23] [Server thread/INFO]: Starting minecraft server version 26.3
+[11:12:23] [Server thread/INFO]: Loading properties
+[11:12:23] [Server thread/INFO]: This server is running Paper version 26.3-273-main@f9a9898 (2026-12-01T09:41:35Z) (Implementing API version 26.3.build.273-stable)
+[11:12:23] [Server thread/INFO]: Console input is disabled due to --noconsole command argument
+[11:12:23] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[11:12:23] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[11:12:23] [Server thread/INFO]: Using 4 threads for Netty based IO
+[11:12:23] [Server thread/INFO]: [MoonriseCommon] Paper is using 3 worker threads, 1 I/O threads
+[11:12:23] [Paper FMA initialiser/INFO]: [ca.spottedleaf.moonrise.common.util.FMA] FMA supported: true (performance test)
+[11:12:23] [Server thread/INFO]: Default game type: SURVIVAL
+[11:12:23] [Server thread/INFO]: Generating keypair
+[11:12:23] [Server thread/INFO]: Starting Minecraft server on *:25565
+[11:12:23] [Server thread/INFO]: Paper: Using Java compression from Velocity.
+[11:12:23] [Server thread/INFO]: Paper: Using Java cipher from Velocity.
+[11:12:23] [Server thread/INFO]: [TycoonSimulator] Loading server plugin TycoonSimulator v0.14.0
+[11:12:23] [Server thread/INFO]: [TycoonPack] Loading server plugin TycoonPack v0.6.0
+[11:12:23] [Server thread/INFO]: Preparing level "world"
+[11:12:24] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:overworld'...
+[11:12:24] [Server thread/INFO]: Preparing spawn area: 100%
+[11:12:24] [Server thread/INFO]: Prepared spawn area in 2 ms
+[11:12:24] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_nether'...
+[11:12:24] [Server thread/INFO]: Prepared spawn area in 1 ms
+[11:12:24] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_end'...
+[11:12:24] [Server thread/INFO]: Prepared spawn area in 1 ms
+[11:12:24] [Server thread/INFO]: Done preparing level "world" (0.404s)
+[11:12:24] [Server thread/INFO]: [TycoonSimulator] Enabling TycoonSimulator v0.14.0
+[11:12:24] [Server thread/INFO]: [TycoonPack] Enabling TycoonPack v0.6.0
+[11:12:24] [Server thread/INFO]: [TycoonPack] Pack local actif sur http://127.0.0.1:25569/Tycoon-0.14.zip SHA-1 23574fa0b4e110b320d46b84c36960f9c3d88f12
+[11:12:24] [Server thread/INFO]: [spark] Starting background profiler...
+[11:12:24] [Server thread/INFO]: [spark] The async-profiler engine is not supported for your os/arch (windows11/amd64), so the built-in Java engine will be used instead.
+[11:12:24] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[11:12:24] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[11:12:24] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[11:12:24] [Server thread/INFO]: Running delayed init tasks
+[11:12:24] [Server thread/INFO]: [TycoonSimulator] Services prêts : sqlite
+[11:12:24] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:tycoon_lobby'...
+[11:12:24] [Server thread/INFO]: Prepared spawn area in 2 ms
+[11:12:25] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:tycoon_realm_1'...
+[11:12:25] [Server thread/INFO]: Prepared spawn area in 1 ms
+[11:12:25] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:tycoon_realm_2'...
+[11:12:25] [Server thread/INFO]: Prepared spawn area in 18 ms
+[11:12:25] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:tycoon_realm_3'...
+[11:12:25] [Server thread/INFO]: Prepared spawn area in 0 ms
+[11:12:25] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:tycoon_realm_4'...
+[11:12:25] [Server thread/INFO]: Prepared spawn area in 1 ms
+[11:12:25] [Server thread/INFO]: Done (10.104s)! For help, type "help"
+[11:12:26] [Paper Async Task Handler Thread - 1/INFO]: *** Currently you are 4 builds behind ***
+[11:12:26] [Paper Async Task Handler Thread - 1/INFO]: *** It is highly recommended to download the latest build from https://papermc.io/downloads/paper ***
+[11:12:47] [User Authenticator #0/INFO]: UUID of player space5214 is 913fd405-b31d-4de3-88ce-c7b06b793875
+[11:12:50] [Server thread/INFO]: System chat: space5214 joined the game
+[11:12:50] [Server thread/INFO]: space5214[/127.0.0.1:53676] logged in with entity id 1 at ([minecraft:tycoon_lobby]0.5, 81.0, 13.5)
+[11:15:58] [Server thread/INFO]: space5214 lost connection: Disconnected
+[11:15:58] [Server thread/INFO]: System chat: space5214 left the game
+[11:16:02] [Server thread/INFO]: Stopping server
+[11:16:02] [Server thread/INFO]: [TycoonPack] Disabling TycoonPack v0.6.0
+[11:16:02] [Server thread/INFO]: [TycoonSimulator] Disabling TycoonSimulator v0.14.0
+[11:16:02] [Server thread/INFO]: Saving players
+[11:16:02] [Server thread/INFO]: Saving worlds
+[11:16:02] [Tycoon-JDBC/INFO]: [TycoonSimulator] Stockage fermé. Profils en attente : 0
+[11:16:02] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[11:16:02] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:overworld'
+[11:16:02] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:overworld'
+[11:16:02] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:overworld'
+[11:16:02] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:overworld' in 0.00s
+[11:16:02] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:overworld'
+[11:16:02] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:overworld'
+[11:16:02] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[11:16:02] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:the_nether'
+[11:16:02] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:the_nether'
+[11:16:02] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:the_nether'
+[11:16:02] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:the_nether' in 0.00s
+[11:16:02] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:the_nether'
+[11:16:02] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:the_nether'
+[11:16:02] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[11:16:02] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:the_end'
+[11:16:02] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:the_end'
+[11:16:02] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:the_end'
+[11:16:02] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:the_end' in 0.00s
+[11:16:02] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:the_end'
+[11:16:02] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:the_end'
+[11:16:02] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:tycoon_lobby
+[11:16:02] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:tycoon_lobby'
+[11:16:02] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:tycoon_lobby'
+[11:16:02] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:tycoon_lobby'
+[11:16:02] [Server thread/INFO]: [ChunkHolderManager] Saved 169 block chunks, 169 entity chunks, 0 poi chunks in world 'minecraft:tycoon_lobby' in 0.05s
+[11:16:02] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:tycoon_lobby'
+[11:16:02] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:tycoon_lobby'
+[11:16:02] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:tycoon_realm_1
+[11:16:02] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:tycoon_realm_1'
+[11:16:02] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:tycoon_realm_1'
+[11:16:02] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:tycoon_realm_1'
+[11:16:02] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:tycoon_realm_1' in 0.00s
+[11:16:02] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:tycoon_realm_1'
+[11:16:02] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:tycoon_realm_1'
+[11:16:02] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:tycoon_realm_2
+[11:16:02] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:tycoon_realm_2'
+[11:16:02] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:tycoon_realm_2'
+[11:16:02] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:tycoon_realm_2'
+[11:16:02] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:tycoon_realm_2' in 0.00s
+[11:16:02] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:tycoon_realm_2'
+[11:16:02] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:tycoon_realm_2'
+[11:16:02] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:tycoon_realm_3
+[11:16:02] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:tycoon_realm_3'
+[11:16:02] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:tycoon_realm_3'
+[11:16:02] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:tycoon_realm_3'
+[11:16:02] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:tycoon_realm_3' in 0.00s
+[11:16:02] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:tycoon_realm_3'
+[11:16:02] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:tycoon_realm_3'
+[11:16:02] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:tycoon_realm_4
+[11:16:02] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:tycoon_realm_4'
+[11:16:02] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:tycoon_realm_4'
+[11:16:02] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:tycoon_realm_4'
+[11:16:02] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:tycoon_realm_4' in 0.00s
+[11:16:02] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:tycoon_realm_4'
+[11:16:02] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:tycoon_realm_4'
+[11:16:02] [Server thread/INFO]: Waiting for all RegionFile I/O tasks to complete...
+[11:16:02] [Server thread/INFO]: All RegionFile I/O tasks to complete
+[11:16:02] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of worker pool for up to 60s...
+[11:16:02] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of I/O pool for up to 60s...

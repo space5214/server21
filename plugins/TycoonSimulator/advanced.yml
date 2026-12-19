@@ -1,0 +1,27 @@
+# Par destination : Golden, Rainbow, Shiny, Huge, Titanic
+fusion:
+  ingredients: [3, 3, 2, 2, 2]
+  diamonds: [10, 28, 70, 160, 360]
+  chance-percent: [100, 95, 90, 75, 60]
+# Pièces, diamants, critique, puissance, trésor, chance, vitesse
+enchant-cost: [10, 14, 18, 16, 22, 24, 8]
+# Identifiant stable : [objectif, pièces, diamants]
+daily:
+  breaks: [5, 60, 3]
+  eggs: [3, 90, 4]
+  boss: [1, 120, 6]
+  event: [2, 100, 5]
+achievements:
+  breaks: [25, 300, 10]
+  eggs: [10, 250, 12]
+  rare: [3, 400, 15]
+  fusion: [1, 200, 8]
+  enchant: [1, 100, 5]
+  zones: [3, 500, 20]
+  boss: [10, 1500, 40]
+  trades: [1, 100, 5]
+festival:
+  # Europe/Paris, lundi = 1 et dimanche = 7
+  days: [6, 7]
+  stars: 5
+  power: 55

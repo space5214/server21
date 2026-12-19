@@ -1,0 +1,101 @@
+# Poids relatifs de Common à Exclusive, puis de Normal à Titanic
+rarities: [55000, 25000, 12000, 5500, 2000, 430, 60, 10]
+variants: [90000, 7000, 2000, 900, 95, 5]
+rarity-power: [100, 125, 160, 210, 300, 450, 700, 1000]
+variant-power: [100, 160, 220, 280, 400, 600]
+# Coût de base en diamants. Le coût double à chaque niveau.
+upgrades: [4, 3, 5, 10, 7, 6, 8]
+capacity: 300
+multi-eight-world: 4
+auto-ticks: 60
+worlds:
+  '1':
+    name: "Spawn World"
+    egg: "Aurore"
+    family: "Miel"
+    palette: [SMOOTH_QUARTZ, LIGHT_BLUE_CONCRETE, GOLD_BLOCK]
+    unlock: 0
+    price: 45
+    scale: 1
+    model: 0
+  '2':
+    name: "Green Forest"
+    egg: "Canopée"
+    family: "Trèfle"
+    palette: [MOSS_BLOCK, LIME_CONCRETE, OAK_LOG]
+    unlock: 400
+    price: 110
+    scale: 2
+    model: 1
+  '3':
+    name: "Desert"
+    egg: "Dune"
+    family: "Sirocco"
+    palette: [SMOOTH_SANDSTONE, ORANGE_TERRACOTTA, CUT_SANDSTONE]
+    unlock: 1400
+    price: 240
+    scale: 4
+    model: 2
+  '4':
+    name: "Volcano"
+    egg: "Magma"
+    family: "Braise"
+    palette: [POLISHED_BLACKSTONE, RED_NETHER_BRICKS, MAGMA_BLOCK]
+    unlock: 4000
+    price: 500
+    scale: 7
+    model: 3
+  '5':
+    name: "Ocean"
+    egg: "Lagune"
+    family: "Corail"
+    palette: [PRISMARINE_BRICKS, CYAN_CONCRETE, SEA_LANTERN]
+    unlock: 10000
+    price: 950
+    scale: 12
+    model: 4
+  '6':
+    name: "Ice World"
+    egg: "Givre"
+    family: "Flocon"
+    palette: [SNOW_BLOCK, PACKED_ICE, BLUE_ICE]
+    unlock: 24000
+    price: 1750
+    scale: 20
+    model: 5
+  '7':
+    name: "Candy World"
+    egg: "Bonbon"
+    family: "Praline"
+    palette: [PINK_CONCRETE, WHITE_CONCRETE, MAGENTA_CONCRETE]
+    unlock: 54000
+    price: 3000
+    scale: 32
+    model: 6
+  '8':
+    name: "Tech World"
+    egg: "Circuit"
+    family: "Pixel"
+    palette: [POLISHED_DEEPSLATE, CYAN_CONCRETE, OXIDIZED_CUT_COPPER]
+    unlock: 115000
+    price: 5200
+    scale: 50
+    model: 7
+  '9':
+    name: "Galaxy World"
+    egg: "Nébuleuse"
+    family: "Cosmo"
+    palette: [BLACK_CONCRETE, PURPLE_CONCRETE, AMETHYST_BLOCK]
+    unlock: 230000
+    price: 9000
+    scale: 78
+    model: 8
+  '10':
+    name: "Fantasy World"
+    egg: "Mirage"
+    family: "Fée"
+    palette: [PURPUR_BLOCK, CHERRY_PLANKS, GOLD_BLOCK]
+    unlock: 450000
+    price: 15000
+    scale: 120
+    model: 9

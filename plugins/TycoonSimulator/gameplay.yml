@@ -1,0 +1,14 @@
+# Intervalle en ticks, vitesse en blocs par seconde
+attack-ticks: 12
+speed: 7.5
+power: [4, 5, 6]
+# PV, résistance, pièces, diamants, délai de retour en secondes
+targets:
+  COINS: [34, 0, 15, 0, 5]
+  DIAMONDS: [55, 1, 0, 3, 10]
+  CRATE: [80, 2, 38, 1, 8]
+  CHEST: [120, 2, 65, 2, 12]
+  GIANT: [215, 3, 125, 5, 18]
+  SPECIAL: [160, 3, 85, 6, 16]
+  BOSS: [360, 4, 230, 12, 30]
+  EVENT: [190, 2, 108, 8, 24]

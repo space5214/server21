@@ -1,0 +1,10 @@
+autosave-seconds: 60
+database:
+  type: sqlite
+  mysql:
+    host: localhost
+    port: 3306
+    schema: tycoon
+    user: tycoon
+    password-env: TYCOON_MYSQL_PASSWORD
+    ssl-mode: VERIFY_IDENTITY
